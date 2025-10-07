@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Firebase config (contains secrets)
+src/config/babygrowth-firebase.json
+src/config/*.json
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.staging
+
+# Model AI files
+src/model_ai/
