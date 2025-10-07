@@ -12,4 +12,4 @@ src/config/*.json
 .env.staging
 
 # Model AI files
-src/model_ai/
+# src/model_ai/
